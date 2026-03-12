@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.information-intelligence-terminal.app/blog/sitemap-index.xml

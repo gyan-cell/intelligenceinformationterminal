@@ -1,0 +1,29 @@
+# Information Intelligence Terminal - protect API routes from crawlers
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /tests/
+
+Sitemap: https://www.information-intelligence-terminal.app/sitemap.xml
+Sitemap: https://www.information-intelligence-terminal.app/blog/sitemap-index.xml
+
+# Allow social media bots for OG previews
+User-agent: Twitterbot
+Allow: /api/story
+Allow: /api/og-story
+
+User-agent: facebookexternalhit
+Allow: /api/story
+Allow: /api/og-story
+
+User-agent: LinkedInBot
+Allow: /api/story
+Allow: /api/og-story
+
+User-agent: Slackbot
+Allow: /api/story
+Allow: /api/og-story
+
+User-agent: Discordbot
+Allow: /api/story
+Allow: /api/og-story
